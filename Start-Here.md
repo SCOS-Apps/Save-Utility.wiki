@@ -2,7 +2,7 @@
 
 First thing firsts, use ```pip install ssave``` to install the module, then import it using:
 ```py
-import ssave
+from ssave import easy as ssave
 ```
 After that, open your file with:
 ```py
