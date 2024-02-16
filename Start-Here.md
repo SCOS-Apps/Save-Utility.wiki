@@ -4,7 +4,11 @@ First thing firsts, use ```pip install ssave``` to install the module, then impo
 ```py
 from ssave import easy as ssave
 ```
-After that, open your file with:
+Or, import the module manually by downloading the zip and extracting it in your project in the folder ```SSave```, and import it using:
+```py
+import SSave\easy as ssave
+```
+After that, open your file with (_Note: this is necessary as it will output an error if not done._):
 ```py
 ssave.open("Path/To/File.ini")
 ```
