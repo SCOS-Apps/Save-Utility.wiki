@@ -2,28 +2,27 @@
 
 First thing firsts, use ```pip install ssave``` to install the module, then import it using:
 ```py
-from ssave import easy as ssave
-```
-Or, import the module manually by downloading the zip and extracting it in your project in the folder ```SSave```, and import it using:
-```py
-import SSave\easy as ssave
+import ssavw
 ```
 After that, open your file with (_Note: this is necessary as it will output an error if not done._):
 ```py
-ssave.open("Path/To/File.ini")
+ssave.sopen("Path/To/File.ini")
 ```
 or include it as a in-line parament:
 ```cmd
 py file.py Path/To/File.ini
 ```
-and close it with:
-```py
-ssave.close()
-```
 
 ## Working With Files
 
 Now that we can open and close files, it's time to edit and read!
+
+### Creating Files
+
+To create files, use:
+```py
+ssave.create(Path/To/File.ini)
+```
 
 ### Reading Files
 
